@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taklifnoma yaratish — TAKLIFNOMA UZ</title><meta name="description" content="Taklifnomangizni tahrirlang va natijani darhol ko'ring."><meta property="og:title" content="Taklifnoma yaratish — TAKLIFNOMA UZ"><meta property="og:description" content="Taklifnomangizni tahrirlang va natijani darhol ko'ring.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>💌</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manrope:wght@400;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body><div id="nav"></div>
+<main><div class="wrap"><div class="tabs" style="padding-top:16px"><button class="btn sm" id="t1" type="button">Tahrirlash</button><button class="btn alt sm" id="t2" type="button">Ko'rish</button></div>
+<div class="ed" id="edw"><form id="ef" class="card panel" novalidate>
+<h3>Tadbir ma'lumotlari</h3><label>Shablon</label><select name="tpl" id="tplsel"></select>
+<label>Tadbir turi</label><select name="type"><option>To'y</option><option>Nikoh</option><option>Unashtiruv</option><option>Tug'ilgan kun</option><option>Sunnat to'yi</option><option>Beshik to'yi</option><option>Yubiley</option><option>Bitiruv kechasi</option><option>Korporativ tadbir</option><option>Boshqa</option></select>
+<label>Tadbir nomi</label><input name="title" maxlength="80"><div class="err" data-f="title"></div>
+<label>Kuyov ismi</label><input name="groom" maxlength="40"><label>Kelin ismi</label><input name="bride" maxlength="40">
+<label>Tug'ilgan kun egasi</label><input name="owner" maxlength="40"><label>Ota-onalar</label><input name="parents" maxlength="80">
+<label>Taklif matni</label><textarea name="msg" rows="3" maxlength="400"></textarea>
+<h3>Sana va vaqt</h3><label>Sana</label><input type="date" name="date"><div class="err" data-f="date"></div><label>Boshlanish</label><input type="time" name="start"><label>Tugash</label><input type="time" name="end">
+<h3>Manzil</h3><label>Restoran nomi</label><input name="venue" maxlength="60"><label>Shahar</label><input name="city" maxlength="40"><label>Manzil</label><input name="address" maxlength="120"><label>Google Maps havolasi</label><input name="map" placeholder="https://maps.google.com/..."><div class="err" data-f="map"></div>
+<h3>Dizayn</h3><label>Fon rangi</label><input type="color" name="bg" value="#fffaf0"><label>Matn rangi</label><input type="color" name="text" value="#3a2f10"><label>Sarlavha rangi</label><input type="color" name="titleColor" value="#b8921e">
+<label>Shrift</label><select name="font"><option>Playfair Display</option><option>Manrope</option><option>Inter</option></select>
+<label>Shrift o'lchami</label><input type="number" name="size" value="16" min="12" max="24"><label>Burchak yumaloqligi</label><input type="number" name="radius" value="16" min="0" max="40">
+<h3>Rasm</h3><input type="file" id="img" accept="image/png,image/jpeg,image/webp"><button type="button" class="btn alt sm" id="rmimg" style="margin-top:6px">Rasmni o'chirish</button>
+<h3>Qo'shimcha</h3><label class="chk"><input type="checkbox" name="countdown" checked> Countdown</label><label class="chk"><input type="checkbox" name="rsvp" checked> RSVP formasi</label>
+<br><button class="btn" type="submit" style="width:100%">Taklifnomani yaratish</button></form>
+<div class="prev"><div id="pv"></div></div></div></div></main>
+<div id="foot"></div><script src="js/data.js"></script><script src="js/storage.js"></script><script src="js/render.js"></script><script src="js/main.js"></script><script src="js/i18n.js"></script><script>const s=document.getElementById("tplsel");s.innerHTML=TK.TEMPLATES.map(t=>`<option value="${t.id}">${TK.esc(t.name)}</option>`).join("");s.id="tpl"</script><script src="js/editor.js"></script></body></html>

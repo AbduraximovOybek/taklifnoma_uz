@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bosh sahifa — TAKLIFNOMA UZ</title><meta name="description" content="To'y, tug'ilgan kun va boshqa tadbirlar uchun elektron taklifnomalar yarating."><meta property="og:title" content="Bosh sahifa — TAKLIFNOMA UZ"><meta property="og:description" content="To'y, tug'ilgan kun va boshqa tadbirlar uchun elektron taklifnomalar yarating.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>💌</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manrope:wght@400;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body><div id="nav"></div>
+<main><div class="wrap"><div class="hero"><div><h1>Eng go'zal lahzalaringiz uchun unutilmas taklifnomalar.</h1>
+<p>To'y, tug'ilgan kun va boshqa maxsus kunlaringiz uchun bir necha daqiqada ajoyib elektron taklifnomalar yarating.</p>
+<a class="btn" href="create.html">Taklifnoma yaratish</a><a class="btn alt" href="templates.html">Shablonlarni ko'rish</a></div>
+<div class="mock"><div class="inv" style="background:#0f3d2e;color:#f2efe0;font-family:'Playfair Display',serif;border-radius:20px"><p style="color:#D4AF37">&#10022; To'y &#10022;</p><h1 style="color:#D4AF37">Jasur &amp; Madina</h1><p>15 avgust 2027, 18:00</p><p>"Samarqand" to'yxonasi</p></div></div></div></div>
+<section><div class="wrap stats"><div class="card"><b id="n1">0</b>Yaratilgan taklifnomalar</div><div class="card"><b id="n2">12</b>Shablonlar</div><div class="card"><b id="n3">6</b>Tadbir turlari</div></div></section>
+<section><div class="wrap"><h2 class="t">Mashhur shablonlar</h2><div class="grid" id="pop"></div><p style="text-align:center;margin-top:24px"><a class="btn" href="templates.html">Barcha shablonlar</a></p></div></section>
+
+</main>
+<div id="foot"></div><script src="js/data.js"></script><script src="js/storage.js"></script><script src="js/render.js"></script><script src="js/main.js"></script><script src="js/i18n.js"></script><script>document.getElementById("n1").textContent=TK.store.invs().length;document.getElementById("pop").innerHTML=TK.TEMPLATES.slice(0,6).map(TK.tplCard).join("")</script></body></html>
